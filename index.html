@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les films à l'affiche de notre cinéma.">
+    <title>CinéVillage - Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CinéVillage</h1>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="search.html">Rechercher un film</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Bienvenue au CinéVillage</h2>
+            <p>Découvrez les meilleurs films du moment !</p>
+            <a href="search.html" class="btn">Découvrir les films</a>
+        </section>
+
+        <section class="movies-section">
+            <h2>Films tendance</h2>
+
+            <div id="movies-container" class="movies-container">
+                <!-- Les films seront ajoutés ici avec JavaScript -->
+            </div>
+
+            <button id="load-more" class="btn">
+                Charger plus de films
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CinéVillage - Tous droits réservés</p>
+    </footer>
+
+    <script type="module" src="js/home.js"></script>
+
+</body>
+</html>
